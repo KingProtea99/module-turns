@@ -1,0 +1,14 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name turns
+version 0.1.0
+engine 0.9.74
+title Turn Order
+summary Whose turn it is: seat or speed order, a time limit, skips and extra turns
+category match
+features Seat order or speed order | Time limit per turn | Skip, extra turn and reverse | Turn order bar
+summary.ko 누구 차례인지: 자리 또는 속도 순서, 제한 시간, 건너뛰기와 추가 턴
+features.ko 자리 순서 또는 속도 순서 | 턴 제한 시간 | 건너뛰기, 추가 턴, 방향 뒤집기 | 순서 표시 막대
+tags multiplayer turn-based board card ui
+icon gameplay
+requires sim 0.1

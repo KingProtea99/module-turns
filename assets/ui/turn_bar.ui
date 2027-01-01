@@ -1,0 +1,48 @@
+# MealKit UI (hand-written): who is up now and next, across the top (turns module).
+#   use turns modules/turns/ui/turn_bar.ui
+# View model: turns::TurnsVm (modules/turns/view/TurnsView.h).
+@format ui 1
+board turn_bar 1920 1080
+  frame bar
+    pos 560 32
+    size hug hug
+    constraints center top
+    visible shown
+    layout row
+    align center
+    gap 12
+    padding 12 20
+    fill #000000C0
+    radius 16
+    text round
+      content {round}
+      fontSize 24
+      color #FFD27A
+    end
+    frame rows
+      size hug hug
+      layout row
+      gap 8
+      list rows
+      frame row
+        size hug 44
+        layout row
+        align center
+        padding 0 16
+        fill #FFFFFF18
+        radius 10
+        text name
+          content {name}
+          fontSize 22
+          color #FFFFFFB0
+          when {now} color #FFFFFF
+        end
+      end
+    end
+    text seconds
+      content {seconds}
+      fontSize 28
+      color #9ED8FF
+    end
+  end
+end

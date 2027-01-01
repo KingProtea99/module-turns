@@ -1,0 +1,9 @@
+# Example: one turn order for a card or board game. Copy the lines into your project's game.compose.
+@format compose 1
+
+kind Match
+  use turns
+    turnSeconds 20
+
+order
+  turns
