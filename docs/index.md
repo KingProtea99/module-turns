@@ -2,7 +2,7 @@
 
 Whose turn it is, for card, board and tactics games: in seat order or fastest first, with a time limit, skipped turns, extra turns and reversing. The module keeps the order; what a player may do on their turn is your game's rules.
 
-- Version 0.1.0, engine 0.9.74 or later, requires the `sim` engine module
+- Version 0.1.1, engine 0.9.74 or later, requires the `sim` engine module
 - State: `turns::Table`, one per match
 - Code: `sim/Turns.h` (rules), `sim/TurnSystem.cpp` (registered system), `view/TurnsView.h` (turn order bar), `editor/Demo.cpp` (demo in the editor)
 
@@ -48,4 +48,5 @@ turns::end(state.turns, tuning.turns);           // from their confirmed command
 
 ## Version history
 
+- 0.1.1: the turn order bar sits lower, clear of a clock at the top of the screen
 - 0.1.0: first version

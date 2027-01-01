@@ -4,7 +4,7 @@
 @format ui 1
 board turn_bar 1920 1080
   frame bar
-    pos 560 32
+    pos 560 96
     size hug hug
     constraints center top
     visible shown
