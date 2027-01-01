@@ -48,5 +48,6 @@ turns::end(state.turns, tuning.turns);           // from their confirmed command
 
 ## Version history
 
+- 0.1.2: the game text in Japanese, Chinese (Simplified and Traditional), Spanish, French, German and Brazilian Portuguese (machine translated)
 - 0.1.1: the turn order bar sits lower, clear of a clock at the top of the screen
 - 0.1.0: first version
